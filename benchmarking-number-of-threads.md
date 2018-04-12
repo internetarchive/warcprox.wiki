@@ -1,5 +1,7 @@
 # Methodology
 
+Intention is to saturate warcprox under realistic load
+
 ## Preparation
 
 1. ran brozzler crawl of some popular sites that should not be affected by
