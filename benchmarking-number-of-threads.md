@@ -1,6 +1,6 @@
 # Methodology
 
-Intention is to saturate warcprox under realistic load
+Intention is to saturate warcprox under realistic load.
 
 ## Preparation
 
@@ -91,10 +91,40 @@ the log line of the last record written to disk.
 * 8836 urls (73.6 urls/s)
 * 201653177 warc bytes (1680443 bytes/s)
 
+### --max-threads=50 --writer-threads=1
+* 2m4s
+* 12743 urls (102.8 urls/s)
+* 330544775 warc bytes (2665683 bytes/s)
+
 ### --max-threads=100 --writer-threads=1
 * 2m3s
 * 12383 urls (100.6 urls/s)
 * 323689997 warc bytes (2631626 bytes/s)
+
+### --max-threads=150 --writer-threads=1
+* 2m4s
+* 12417 urls (100.1 urls/s)
+* 328685433 warc bytes (2650688 bytes/s)
+
+### --max-threads=200 --writer-threads=1
+* 2m3s
+* 12027 urls (97.8 urls/s)
+* 295704025 warc bytes (2404098 bytes/s)
+
+### --max-threads=300 --writer-threads=1
+* 2m1s
+* 12366 urls (102.2 urls/s)
+* 323261586 warc bytes (2671583 bytes/s)
+
+### --max-threads=200 --writer-threads=2
+* 2m4s
+* 12630 urls (101.8 urls/s)
+* 331888758 warc bytes (2676522 bytes/s)
+
+### --max-threads=100 --writer-threads=2
+* 2m3s
+* 12628 urls (102.7 urls/s)
+* 333533547 warc bytes (2711655 bytes/s)
 
 ### --max-threads=100 --writer-threads=3
 * 2m4s
