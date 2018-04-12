@@ -144,15 +144,14 @@ the log line of the last record written to disk.
 # Conclusion
 
 In this scenario at least there was no appreciable performance gain running
-with more than one writer thread. `--max-threads=100 --writer-threads=1`
-seems optimal.
+with more than one writer thread. And basically the same performance with 50,
+100, or 150 proxy threads. Recommending `--max-threads=100 --writer-threads=1`.
 
 # Additional thoughts
 
 There are many more things we could test:
 * other stuff happening on the machine (e.g. a process moving warcs into
   permanent storage, store-warcs.py in the archive-it case)
-* different numbers of proxy threads (e.g. 20, 50, 150, 300)
 * enable stats, try the different implementations
 * enable dedup, try the different implementations
 * disable gzip
